@@ -1,5 +1,5 @@
 # SOLO-HER-Portfolio
-# SOLO.HER 🌸
+
 
 ### A Travel Companion Designed for Women
 
